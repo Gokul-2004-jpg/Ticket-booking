@@ -1,0 +1,18 @@
+h1{
+    color: rgb(100, 12, 182);
+    background:linear-gradient(rgb(194, 151, 111),rgb(231, 141, 31));
+    text-align: center;
+    font-weight: bold;
+}
+ul{
+    background:linear-gradient(rgb(119, 211, 210),rgb(112, 126, 220));
+    padding: 20px;
+    height: 60px;
+    width: 100%;
+    display: inline-block;
+}
+.p{
+     text-align: center;
+    background:repeating-linear-gradient(rgb(159, 185, 149),green);
+    color: black;
+}
